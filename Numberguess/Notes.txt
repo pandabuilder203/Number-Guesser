@@ -1,0 +1,23 @@
+Notes
+
+Number Guessing Game
+- game randomly picks a number
+- user guesses the number
+- game says higher or lower until correct guess is made or guess run out
+
+Difficulty
+- easy (10 guesses, range 100)
+- medium (7 guesses, range 1000)
+- hard (6 guesses, range 10000)
+
+Game Play 
+- Splash Screen
+    - Game Setup 
+    - choose diffuculty
+        - pick number
+    - user guess
+        - higher, lower, correct
+- Game Over
+    - Win screen
+    - lose screen
+
